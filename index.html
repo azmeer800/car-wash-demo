@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AquaShine Car Wash & Detailing - Car Wash in Phoenix, AZ | Wash Packages & Detailing Prices</title>
+<meta name="description" content="AquaShine Car Wash & Detailing, Phoenix AZ. Express wash from $10, full detailing from $129, ceramic spray wax and interior deep cleans. Call (602) 555-0138.">
+<style>
+  :root{--dark:#06283d;--dark2:#0a3852;--dark3:#0f4f73;--acc:#00a8cc;--acc2:#4fd8f2;--paper:#f6f5f1;--white:#fff;--ink:#1d2329;--soft:#5d686f;--line:#dde0e2;--steel:#eceae4}
+  *{margin:0;padding:0;box-sizing:border-box} html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Arial Black',Arial,sans-serif;letter-spacing:.01em;line-height:1.15}
+  a{color:inherit} .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .tag{display:inline-block;background:var(--acc);color:#fff;font-weight:700;font-size:12px;letter-spacing:.22em;text-transform:uppercase;padding:6px 14px;border-radius:3px;font-family:Arial,sans-serif}
+  .topbar{background:var(--acc);color:#fff;text-align:center;padding:11px 16px;font-weight:700;font-size:16px;font-family:Arial,sans-serif}
+  .topbar a{color:#fff;text-decoration:underline;text-underline-offset:3px;font-size:18px;white-space:nowrap}
+  header{position:sticky;top:0;z-index:60;background:var(--dark);border-bottom:4px solid var(--acc)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+  .brand{color:#fff;text-decoration:none;font-size:22px;line-height:1.05;font-weight:700}
+  .brand span{color:var(--acc2)} .brand small{display:block;font-family:Arial,sans-serif;font-size:10px;letter-spacing:.3em;color:#b9c4c9;font-weight:700}
+  .links{display:flex;gap:26px;align-items:center;font-family:Arial,sans-serif}
+  .links a{color:#d6dee2;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+  .links a:hover{color:#fff} .callbtn{background:var(--acc);color:#fff!important;padding:11px 18px;border-radius:4px}
+  @media(max-width:820px){.links a:not(.callbtn){display:none}}
+  .hero{background:linear-gradient(135deg,var(--dark) 55%,var(--dark3));color:#fff;padding:64px 0 56px;position:relative;overflow:hidden}
+  .hero:after{content:"";position:absolute;right:-70px;top:-70px;width:340px;height:340px;border:44px solid rgba(0,168,204,.22);border-radius:50%}
+  .hero h1{font-size:clamp(32px,5.2vw,54px);max-width:780px} .hero h1 span{color:var(--acc2)}
+  .hero p{max-width:640px;color:#d3dce0;font-size:18px;margin:18px 0 26px}
+  .trustrow{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px;font-family:Arial,sans-serif}
+  .trust{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-left:5px solid var(--acc);padding:10px 16px;font-weight:700;font-size:14px}
+  .trust b{color:var(--acc2)} .herobtns{display:flex;gap:14px;flex-wrap:wrap;position:relative;z-index:2;font-family:Arial,sans-serif}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:15px 28px;border-radius:4px;font-size:15px}
+  .btn-o{background:var(--acc);color:#fff} .btn-g{border:2px solid #fff;color:#fff}
+  section{padding:62px 0} .sec-head{margin-bottom:30px} .sec-head h2{font-size:clamp(26px,3.6vw,38px);color:var(--dark)}
+  .sec-head p{color:var(--soft);max-width:660px;margin-top:8px} .sec-head .tag{margin-bottom:12px}
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .svc{background:var(--white);border:1px solid var(--line);border-top:6px solid var(--dark);padding:24px;border-radius:4px}
+  .svc.hot{border-top-color:var(--acc)} .svc h3{font-size:18px;color:var(--dark);margin-bottom:6px;font-family:Arial,sans-serif}
+  .svc p{color:var(--soft);font-size:15px} .price{margin-top:14px;font-weight:800;color:var(--acc);font-size:21px;font-family:Arial,sans-serif}
+  .price small{color:var(--soft);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+  .note{margin-top:18px;background:var(--steel);border-left:6px solid var(--acc);padding:16px 20px;font-size:15px}
+  .reviews{background:var(--dark);color:#fff} .reviews .sec-head h2{color:#fff}
+  .ratingline{font-size:19px;font-weight:700;margin-bottom:26px;font-family:Arial,sans-serif} .ratingline .stars{color:#ffb02e;letter-spacing:3px;font-size:22px}
+  .rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+  .rev{background:var(--dark2);border:1px solid rgba(255,255,255,.14);padding:24px;border-radius:4px} .rev .stars{color:#ffb02e;letter-spacing:2px}
+  .rev p{color:#dde5e9;margin:10px 0 14px;font-size:15px} .rev b{color:var(--acc2);font-size:14px;letter-spacing:.06em;text-transform:uppercase;font-family:Arial,sans-serif}
+  .two{display:grid;grid-template-columns:1.2fr .8fr;gap:26px} @media(max-width:820px){.two{grid-template-columns:1fr}}
+  .panel{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:28px} .panel h3{color:var(--dark);font-size:20px;margin-bottom:16px;font-family:Arial,sans-serif}
+  .areas{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:15px} .areas li:before{content:"▸ ";color:var(--acc);font-weight:900}
+  .info-line{font-size:15px;margin-bottom:14px} .info-line b{display:block;color:var(--dark);text-transform:uppercase;font-size:12px;letter-spacing:.16em;margin-bottom:2px;font-family:Arial,sans-serif}
+  .info-line a{color:var(--acc);font-weight:700;text-decoration:none;font-size:19px;font-family:Arial,sans-serif}
+  .formsec{background:var(--steel)} form{display:grid;grid-template-columns:1fr 1fr;gap:14px;font-family:Arial,sans-serif} @media(max-width:640px){form{grid-template-columns:1fr}}
+  label{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dark);display:block;margin-bottom:6px}
+  input,select,textarea{width:100%;padding:13px;border:1px solid #bcc3c8;border-radius:4px;font-size:15px;background:#fff;font-family:Arial,sans-serif}
+  textarea{grid-column:1/-1;min-height:96px}
+  button.submit{background:var(--acc);color:#fff;border:none;padding:16px;text-transform:uppercase;letter-spacing:.06em;font-size:16px;font-weight:800;border-radius:4px;cursor:pointer;grid-column:1/-1}
+  .formnote{grid-column:1/-1;font-size:13px;color:var(--soft);text-align:center}
+  footer{background:var(--dark);color:#aeb9be;padding:44px 0 90px;font-size:14px} footer .fbrand{color:#fff;font-size:19px;margin-bottom:10px;font-weight:700}
+  footer .fbrand span{color:var(--acc2)} footer a{color:var(--acc2);font-weight:700;text-decoration:none}
+  .demoflag{margin-top:22px;border-top:1px solid rgba(255,255,255,.16);padding-top:18px;font-size:13px;color:#8b989e}
+  .sticky-call{position:fixed;left:0;right:0;bottom:0;z-index:80;background:var(--acc);color:#fff;text-align:center;padding:14px;text-transform:uppercase;letter-spacing:.05em;font-size:16px;font-weight:800;text-decoration:none;font-family:Arial,sans-serif;box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+</style>
+</head>
+<body>
+<div class="topbar">WASH CLUB - unlimited express washes, one monthly price. <a href="tel:+16025550138">Call (602) 555-0138 now</a></div>
+<header><div class="wrap nav">
+<a class="brand" href="#">Aqua<span>Shine</span> Car Wash<small>Phoenix · Arizona</small></a>
+<nav class="links"><a href="#services">Packages</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a><a href="#contact" class="callbtn">See Packages</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<span class="tag">Phoenix Car Wash & Detailing</span>
+<h1>A clean car in <span>five minutes</span>, or a detail that feels brand new</h1>
+<p>Drive through for a fast, safe express wash, or leave your car with our detailing team for interior deep cleans, paint care and ceramic protection, all at clear menu prices with no upsell pressure.</p>
+<div class="trustrow"><div class="trust">Soft-touch &amp; <b>paint-safe</b></div><div class="trust">Free <b>vacuums</b> with every wash</div><div class="trust"><b>4.8★</b> from 1,400+ reviews</div><div class="trust">Open <b>7 days</b> a week</div></div>
+<div class="herobtns"><a class="btn btn-o" href="tel:+16025550138">Call (602) 555-0138</a><a class="btn btn-g" href="#contact">See Packages</a></div>
+</div></div>
+<section id="services"><div class="wrap">
+<div class="sec-head"><span class="tag">Wash Packages & Detailing</span><h2>Menu prices - what you see is what you pay</h2><p>Every wash includes free use of our vacuums and mat cleaners. Detailing is done at our Phoenix site; call ahead on weekends as detail bays fill up.</p></div>
+<div class="svc-grid"><div class="svc hot"><h3>Express Exterior Wash</h3><p>Soft-touch wash, spot-free rinse and power dry. In and out in about five minutes.</p><div class="price"><small>Just</small> $10</div></div>
+<div class="svc"><h3>Shine & Protect Wash</h3><p>Express wash plus triple-foam polish, underbody rinse and spray wax for a deeper shine.</p><div class="price"><small>Just</small> $16</div></div>
+<div class="svc"><h3>Ceramic Shield Wash</h3><p>Our best wash: ceramic spray sealant, tyre shine, rain-repellent glass treatment included.</p><div class="price"><small>Just</small> $22</div></div>
+<div class="svc"><h3>Unlimited Wash Club</h3><p>Unlimited Ceramic Shield washes for one car, every month. Cancel any time at the till or by phone.</p><div class="price"><small>Per month</small> $34.99</div></div>
+<div class="svc"><h3>Interior Deep Clean</h3><p>Full vacuum, steam clean, leather conditioning, glass inside and out, and odour neutralising.</p><div class="price"><small>From</small> $89</div></div>
+<div class="svc"><h3>Full Detail - Inside & Out</h3><p>Ceramic Shield wash, clay treatment, machine polish for light marks, plus a full interior deep clean.</p><div class="price"><small>From</small> $179</div></div>
+<div class="svc"><h3>Mini Detail</h3><p>Express wash, hand wax, interior vacuum, windows and dash, done in about an hour.</p><div class="price"><small>From</small> $69</div></div>
+<div class="svc"><h3>Pet Hair & Stain Rescue</h3><p>Specialist pet-hair removal and fabric or carpet stain treatment, added to any interior service.</p><div class="price"><small>From</small> $45</div></div>
+<div class="svc"><h3>Headlight Restoration</h3><p>Cloudy headlights polished clear and sealed, improving night visibility and appearance.</p><div class="price"><small>Per pair</small> $59</div></div></div>
+<div class="note"><b>Good to know:</b> Rain guarantee: if it rains within 48 hours of a Shine & Protect or Ceramic Shield wash, come back for a free re-wash.</div>
+</div></section>
+<section class="reviews" id="reviews"><div class="wrap">
+<div class="sec-head"><span class="tag">Customer Reviews</span><h2>Phoenix drivers keep their shine here</h2></div>
+<div class="ratingline"><span class="stars">★★★★★</span> 4.8 rating · 1,400+ verified reviews</div>
+<div class="rev-grid"><div class="rev"><div class="stars">★★★★★</div><p>"The unlimited club pays for itself by the second wash. Car looks freshly waxed every single week."</p><b>Dana M. - Arcadia</b></div>
+<div class="rev"><div class="stars">★★★★★</div><p>"Full detail on my five-year-old SUV and the interior honestly looks new. Pet hair completely gone."</p><b>Chris R. - Tempe</b></div>
+<div class="rev"><div class="stars">★★★★★</div><p>"Fast line even on Saturday morning, free vacuums that actually work, and nobody pushing upgrades."</p><b>Selena G. - North Phoenix</b></div></div>
+</div></section>
+<section id="areas"><div class="wrap">
+<div class="sec-head"><span class="tag">Where We Are</span><h2>One site, easy to reach across Phoenix</h2></div>
+<div class="two">
+<div class="panel"><h3>Areas Our Customers Come From</h3><ul class="areas"><li>Phoenix (all areas)</li><li>Scottsdale</li><li>Tempe</li><li>Mesa</li><li>Glendale</li><li>Chandler</li><li>Peoria</li><li>Paradise Valley</li><li>Ahwatukee</li><li>Arcadia</li><li>North Phoenix</li><li>South Mountain</li></ul></div>
+<div class="panel"><h3>Visit or Call</h3><div class="info-line"><b>Phone</b><a href="tel:+16025550138">(602) 555-0138</a></div>
+<div class="info-line"><b>Site</b>2718 E Camelback Rd, Phoenix, AZ 85016</div>
+<div class="info-line"><b>Hours</b>Mon-Sat, 7:00am - 8:00pm<br>Sun, 8:00am - 7:00pm</div>
+<div class="info-line"><b>Detailing</b>Detail bays: Mon-Sun from 8:00am, call ahead on weekends</div></div>
+</div></div></section>
+<section class="formsec" id="contact"><div class="wrap">
+<div class="sec-head"><span class="tag">Ask Us</span><h2>Questions about a package or detail?</h2><p>Ask about Wash Club, detailing or fleet washing for business vehicles and we will call you back. For today's wash, just drive in, no need to call ahead.</p></div>
+<form onsubmit="event.preventDefault();alert('Thanks! We will call you back shortly.');">
+<div><label>Your name</label><input type="text" placeholder="Full name" required></div>
+<div><label>Phone</label><input type="tel" placeholder="(602) 555-0000" required></div>
+<div><label>What do you need?</label><select><option>Wash Club membership</option><option>Full detail</option><option>Interior deep clean</option><option>Fleet / business vehicles</option><option>Gift cards</option><option>Something else</option></select></div>
+<div><label>Your area</label><input type="text" placeholder="e.g. Scottsdale"></div>
+<textarea placeholder="Tell us your vehicle type and what you would like done."></textarea>
+<button class="submit" type="submit">Ask AquaShine</button>
+<div class="formnote">No spam, no obligation. We reply during opening hours.</div>
+</form>
+</div></section>
+<footer><div class="wrap">
+<div class="fbrand">Aqua<span>Shine</span> Car Wash</div>
+<p>2718 E Camelback Rd, Phoenix, AZ 85016 · <a href="tel:+16025550138">(602) 555-0138</a></p>
+<p style="margin-top:6px">Express car wash, detailing and unlimited wash plans in Phoenix, Arizona.</p>
+<div class="demoflag"><p>Concept demo website designed by Azher for car wash businesses. Not a real business.</p><p style="margin-top:4px">Designed by Azher · Malegaon, Maharashtra 423203, India</p></div>
+</div></footer>
+<a class="sticky-call" href="tel:+16025550138">☎ Tap to Call - (602) 555-0138</a>
+</body></html>
